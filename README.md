@@ -1,674 +1,245 @@
-\# ✈️ TripSync
+# ✈️ TripSync
 
-\### Smart Group Travel Planning \& Expense Management Platform
-
-
+### **Smart Group Travel Planning & Expense Management Platform**
 
 <p align="center">
-
-&#x20; <strong>Plan Together. Travel Better. Split Smarter.</strong>
-
+  <strong>Plan Together. Travel Better. Split Smarter.</strong>
 </p>
-
-
 
 <p align="center">
-
-&#x20; A modern backend application built to make group travel planning, collaboration, itinerary management, and shared expense tracking simple and organized.
-
+  A modern backend application built to simplify group travel planning, collaboration, itinerary management, and shared expense tracking.
 </p>
-
-
 
 <p align="center">
-
-&#x20; <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge\&logo=openjdk" alt="Java"/>
-
-&#x20; <img src="https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=for-the-badge\&logo=springboot" alt="Spring Boot"/>
-
-&#x20; <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql" alt="MySQL"/>
-
-&#x20; <img src="https://img.shields.io/badge/Redis-Caching-DC382D?style=for-the-badge\&logo=redis" alt="Redis"/>
-
-&#x20; <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge\&logo=docker" alt="Docker"/>
-
+  <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=for-the-badge&logo=springboot" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-Caching-DC382D?style=for-the-badge&logo=redis" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker" alt="Docker" />
 </p>
 
+---
 
+## **📌 About the Project**
 
-\---
-
-
-
-\## 📌 About the Project
-
-
-
-\*\*TripSync\*\* is a group travel management platform designed to help travelers organize trips from planning to settlement.
-
-
+**TripSync** is a group travel management platform designed to help travelers organize their trips — from planning and collaboration to expense tracking and settlement.
 
 Planning a trip with friends or family often involves scattered messages, confusing itineraries, shared expenses, and difficulty tracking who paid for what.
 
+TripSync brings these activities together in one organized platform.
 
+The application provides REST APIs for managing:
 
-TripSync brings these activities into one organized system.
+- Trips and trip members
+- Invitations and collaboration
+- Itineraries and activities
+- Shared expenses and settlements
+- Travel documents
+- Notifications and user management
 
+The project focuses on building a **secure, maintainable, and scalable backend** using modern Java and Spring Boot technologies.
 
+---
 
-The application provides REST APIs for managing trips, members, invitations, itineraries, expenses, settlements, documents, and notifications.
+## **🌟 Key Features**
 
+### **🔐 Authentication & Security**
 
+- User registration and login
+- JWT-based authentication
+- Protected REST API endpoints
+- Role-based access control
+- Secure password handling
 
-The project focuses on building a \*\*secure, maintainable, and scalable backend\*\* using modern Java and Spring Boot technologies.
+### **🧳 Trip Management**
 
+- Create, view, update, and manage trips
+- Manage trip members
+- Assign member roles
+- Organize trip information in one place
 
+### **🤝 Collaboration & Invitations**
 
-\---
+- Invite users to join trips
+- Manage invitation status
+- Collaborate with trip members
+- Support shared trip planning
 
+### **🗺️ Itinerary Management**
 
+- Create trip itineraries
+- Add activities and schedules
+- Update planned activities
+- Organize travel plans day by day
 
-\## 🌟 Key Features
+### **💰 Expense Management**
 
+- Record shared trip expenses
+- Split expenses among members
+- Track member balances
+- Calculate who owes whom
+- Manage settlements between travelers
 
+### **📄 Document Management**
 
-\### 🔐 Authentication \& Security
+- Upload trip-related documents
+- Store travel documents
+- Download documents when needed
 
-\- User registration and login
+### **🔔 Notifications**
 
-\- JWT-based authentication
+- Trip-related notifications
+- Invitation notifications
+- Updates for important trip activities
 
-\- Protected REST API endpoints
+### **🛠️ Admin Management**
 
-\- Role-based access control
+- Administrative user operations
+- User account management
+- Admin-level API access
 
-\- Secure password handling
+---
 
+## **💡 Why TripSync?**
 
-
-\### 🧳 Trip Management
-
-\- Create, view, update, and manage trips
-
-\- Manage trip members
-
-\- Assign member roles
-
-\- Organize trip information in one place
-
-
-
-\### 🤝 Collaboration \& Invitations
-
-\- Invite users to join trips
-
-\- Manage invitation status
-
-\- Collaborate with trip members
-
-\- Support shared trip planning
-
-
-
-\### 🗺️ Itinerary Management
-
-\- Create trip itineraries
-
-\- Add activities and schedules
-
-\- Update planned activities
-
-\- Organize travel plans day by day
-
-
-
-\### 💰 Expense Management
-
-\- Record shared trip expenses
-
-\- Split expenses among members
-
-\- Track member balances
-
-\- Calculate who owes whom
-
-\- Manage settlements between travelers
-
-
-
-\### 📄 Document Management
-
-\- Upload trip-related documents
-
-\- Store travel documents
-
-\- Download documents when needed
-
-
-
-\### 🔔 Notifications
-
-\- Trip-related notifications
-
-\- Invitation notifications
-
-\- Updates for important trip activities
-
-
-
-\### 🛠️ Admin Management
-
-\- Administrative user operations
-
-\- User account management
-
-\- Admin-level API access
-
-
-
-\---
-
-
-
-\## 💡 Why TripSync?
-
-
-
-| Problem | TripSync Solution |
-
+| **Problem** | **TripSync Solution** |
 |---|---|
-
 | Trip details are scattered | Centralized trip management |
-
 | Members cannot track plans easily | Shared itinerary management |
-
 | Expense calculations become confusing | Expense splitting and balance tracking |
-
 | Invitations are difficult to manage | Invitation management APIs |
-
 | Travel documents get lost | Document upload and download |
-
 | Payments are difficult to settle | Settlement management |
 
+---
 
+## **🧰 Technology Stack**
 
-\---
-
-
-
-\## 🧰 Technology Stack
-
-
-
-| Technology | Purpose |
-
+| **Technology** | **Purpose** |
 |---|---|
+| **Java** | Backend programming language |
+| **Spring Boot** | Application framework |
+| **Spring Security** | API security |
+| **JWT** | Token-based authentication |
+| **Spring Data JPA** | Database access |
+| **MySQL** | Relational database |
+| **Flyway** | Database schema versioning |
+| **Redis** | Caching |
+| **Swagger / OpenAPI** | API documentation |
+| **Maven** | Dependency management and build |
+| **Docker** | Application containerization |
+| **Docker Compose** | Multi-container development setup |
 
-| \*\*Java\*\* | Backend programming language |
+---
 
-| \*\*Spring Boot\*\* | Application framework |
+## **🏗️ Architecture & Project Structure**
 
-| \*\*Spring Security\*\* | API security |
-
-| \*\*JWT\*\* | Token-based authentication |
-
-| \*\*Spring Data JPA\*\* | Database access |
-
-| \*\*MySQL\*\* | Relational database |
-
-| \*\*Flyway\*\* | Database schema versioning |
-
-| \*\*Redis\*\* | Caching |
-
-| \*\*Swagger / OpenAPI\*\* | API documentation |
-
-| \*\*Maven\*\* | Dependency management and build |
-
-| \*\*Docker\*\* | Application containerization |
-
-| \*\*Docker Compose\*\* | Multi-container development setup |
-
-
-
-\---
-
-
-
-\## 🏗️ Architecture \& Project Structure
-
-
-
-TripSync follows a \*\*feature-based modular architecture\*\*, keeping related controllers, services, repositories, DTOs, and entities organized by business domain.
-
-
+TripSync follows a **feature-based modular architecture**, keeping related controllers, services, repositories, DTOs, and entities organized by business domain.
 
 ```text
-
 TripSync/
-
 │
-
 ├── .mvn/
-
-├── src/
-
-│   ├── main/
-
-│   │   ├── java/com/tripsync/
-
-│   │   │   ├── auth/
-
-│   │   │   ├── common/
-
-│   │   │   ├── config/
-
-│   │   │   ├── document/
-
-│   │   │   ├── expense/
-
-│   │   │   ├── invitation/
-
-│   │   │   ├── itinerary/
-
-│   │   │   ├── notification/
-
-│   │   │   ├── settlement/
-
-│   │   │   ├── trip/
-
-│   │   │   └── user/
-
-│   │   │
-
-│   │   └── resources/
-
-│   │       ├── application.properties
-
-│   │       └── db/migration/
-
-│   │
-
-│   └── test/
-
 │
-
+├── src/
+│   ├── main/
+│   │   ├── java/com/tripsync/
+│   │   │   ├── auth/
+│   │   │   ├── common/
+│   │   │   ├── config/
+│   │   │   ├── document/
+│   │   │   ├── expense/
+│   │   │   ├── invitation/
+│   │   │   ├── itinerary/
+│   │   │   ├── notification/
+│   │   │   ├── settlement/
+│   │   │   ├── trip/
+│   │   │   └── user/
+│   │   │
+│   │   └── resources/
+│   │       ├── application.properties
+│   │       └── db/migration/
+│   │
+│   └── test/
+│
 ├── Dockerfile
-
 ├── docker-compose.yml
-
 ├── .dockerignore
-
 ├── .gitignore
-
 ├── pom.xml
-
 ├── mvnw
-
 └── mvnw.cmd
-
 ```
 
+### **Architecture Highlights**
 
+- Modular package structure
+- Separation of controller, service, and repository layers
+- DTO-based request and response handling
+- Centralized exception handling
+- Database migration management
+- Container-ready application structure
 
-\### Architecture Highlights
+---
 
+## **📚 API Documentation**
 
+TripSync uses **Swagger UI / OpenAPI** to provide interactive API documentation.
 
-\- Modular package structure
+### **Local Swagger UI**
 
-\- Separation of controller, service, and repository layers
+[Open Swagger UI](http://localhost:8081/swagger-ui/index.html)
 
-\- DTO-based request and response handling
+### **OpenAPI Specification**
 
-\- Centralized exception handling
+[View OpenAPI JSON](http://localhost:8081/v3/api-docs)
 
-\- Database migration management
+> These links work when TripSync is running locally on port `8081`. Update the links with your live API domain after deployment.
 
-\- Container-ready application structure
+---
 
-
-
-\---
-
-
-
-\## 📚 API Documentation
-
-
-
-TripSync uses \*\*Swagger UI / OpenAPI\*\* to provide interactive API documentation.
-
-
-
-\### Local Swagger UI
-
-
-
-\[Open Swagger UI](http://localhost:8081/swagger-ui/index.html)
-
-
-
-\### OpenAPI Specification
-
-
-
-\[View OpenAPI JSON](http://localhost:8081/v3/api-docs)
-
-
-
-> These links work when TripSync is running locally on port `8081`. After deployment, replace them with your live API domain.
-
-
-
-\---
-
-
-
-\## 🐳 Run with Docker
-
-
+## **🐳 Run with Docker**
 
 TripSync includes Docker configuration for containerized development.
 
+### **Prerequisites**
 
+- Docker Desktop
+- Git
+- Java version compatible with the project
+- Required environment variables
 
-\### Prerequisites
-
-
-
-\- Docker Desktop
-
-\- Git
-
-\- Java version compatible with the project
-
-\- Required environment variables
-
-
-
-\### Clone the Repository
-
-
+### **1. Clone the Repository**
 
 ```bash
-
-git clone https://github.com/YOUR\_USERNAME/TripSync.git
-
+git clone https://github.com/anish529/TripSync.git
 cd TripSync
-
 ```
 
-
-
-\### Configure Environment Variables
-
-
+### **2. Configure Environment Variables**
 
 Create a `.env` file in the project root.
 
-
-
 ```env
+DB_URL=jdbc:mysql://localhost:3306/tripsync_db
+DB_USERNAME=root
+DB_PASSWORD=your_database_password
 
-DB\_URL=jdbc:mysql://localhost:3306/tripsync\_db
-
-DB\_USERNAME=root
-
-DB\_PASSWORD=your\_database\_password
-
-
-
-JWT\_SECRET=your\_long\_random\_jwt\_secret
-
-RESEND\_API\_KEY=your\_resend\_api\_key
-
+JWT_SECRET=your_long_random_jwt_secret
+RESEND_API_KEY=your_resend_api_key
 ```
 
+Use the exact environment variable names required by your application configuration.
 
+**Never commit your `.env` file or real credentials to GitHub.**
 
-Use the exact environment variable names required by your configuration.
-
-
-
-\*\*Never commit your `.env` file or real credentials to GitHub.\*\*
-
-
-
-\### Start the Application
-
-
+### **3. Start the Application**
 
 ```bash
-
 docker compose up --build
-
 ```
 
-
-
-\### Stop the Application
-
-
+### **4. Stop the Application**
 
 ```bash
-
-docker compose down
-
-```
-
-
-
-To remove containers and database volumes:
-
-
-
-```bash
-
-docker compose down -v
-
-```
-
-
-
-> Warning: Removing volumes may permanently delete local database data.
-
-
-
-\---
-
-
-
-\## 💻 Run Locally
-
-
-
-On Windows, open the project terminal and run:
-
-
-
-```powershell
-
-.\\mvnw.cmd spring-boot:run
-
-```
-
-
-
-Build the application:
-
-
-
-```powershell
-
-.\\mvnw.cmd clean package
-
-```
-
-
-
-Run tests:
-
-
-
-```powershell
-
-.\\mvnw.cmd test
-
-```
-
-
-
-Make sure MySQL, Redis, and the required environment variables are configured before starting the application.
-
-
-
-\---
-
-
-
-\## 🔒 Security Practices
-
-
-
-TripSync is designed with security-focused backend practices:
-
-
-
-\- JWT-based authentication
-
-\- Protected API endpoints
-
-\- Environment-based configuration for secrets
-
-\- Password hashing
-
-\- Role-based authorization
-
-\- Centralized error handling
-
-\- Separation of public and protected operations
-
-
-
-Sensitive configuration such as database credentials, JWT secrets, and API keys should be provided through environment variables rather than committed source files.
-
-
-
-\---
-
-
-
-\## 🚀 Engineering Highlights
-
-
-
-This project demonstrates practical backend engineering concepts:
-
-
-
-\- RESTful API development
-
-\- Modular backend design
-
-\- Authentication and authorization
-
-\- Relational database modeling
-
-\- Database schema migrations
-
-\- Caching integration
-
-\- Docker-based development
-
-\- API documentation
-
-\- Configuration management
-
-\- Exception handling
-
-
-
-\---
-
-
-
-\## 🗺️ Project Roadmap
-
-
-
-Potential improvements and future enhancements:
-
-
-
-\- \[ ] Complete automated unit and integration testing
-
-\- \[ ] Improve test coverage with JUnit and Mockito
-
-\- \[ ] Add CI/CD pipeline using GitHub Actions
-
-\- \[ ] Deploy backend with production database and Redis
-
-\- \[ ] Add email verification and password recovery
-
-\- \[ ] Add trip analytics and spending reports
-
-\- \[ ] Add travel budget recommendations
-
-\- \[ ] Build a React-based frontend
-
-\- \[ ] Add cloud document storage
-
-\- \[ ] Add monitoring and application health dashboards
-
-
-
-\---
-
-
-
-\## 👨‍💻 Developer
-
-
-
-\*\*Anish Kumar Prajapati\*\*
-
-
-
-Java Backend Developer | Spring Boot | REST APIs | MySQL | Docker
-
-
-
-I enjoy building practical software projects, learning backend engineering, and improving my skills in Java, Spring Boot, database design, and application security.
-
-
-
-\### Connect with Me
-
-
-
-\- GitHub: \[Anish529](https://github.com/anish529)
-
-\- LinkedIn: Add your LinkedIn profile URL here
-
-
-
-\---
-
-
-
-<p align="center">
-
-&#x20; <strong>Built with Java, Spring Boot, and a passion for backend development.</strong>
-
-</p>
-
-
-
-<p align="center">
-
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-
-</p>
-
-
-
+docker
